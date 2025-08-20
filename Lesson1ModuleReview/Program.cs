@@ -24,6 +24,10 @@ class Program
     }
     
     //Square Area Method
+    public static double AreaOfASquare(double side)
+    {
+        return side * side;
+    }
     
     static void Main(string[] args)
     {
