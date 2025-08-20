@@ -8,7 +8,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="dca8d39d-e33c-40ef-943f-cd8ee1966b54" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Lesson1ModuleReview/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Lesson1ModuleReview/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Lesson1ModuleReview/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Lesson1ModuleReview/Program.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -74,7 +73,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1755717156696</updated>
-      <workItem from="1755717157913" duration="740000" />
+      <workItem from="1755717157913" duration="1090000" />
     </task>
     <servers />
   </component>

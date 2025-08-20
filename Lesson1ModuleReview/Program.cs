@@ -18,6 +18,10 @@ class Program
     }
     
     //Rectangle Area Method
+    public static double AreaOfARectangle(double length, double width)
+    {
+        return length * width;
+    }
     
     //Square Area Method
     
