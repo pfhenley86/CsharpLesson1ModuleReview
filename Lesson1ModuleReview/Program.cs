@@ -12,9 +12,9 @@ class Program
     }
     
     //Triangle Area Method
-    public static double AreaOfATriangle()
+    public static double AreaOfATriangle(double baseLength, double height)
     {
-        
+        return 0.5 * baseLength * height;
     }
     
     //Rectangle Area Method
