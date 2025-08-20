@@ -15,6 +15,7 @@ class Program
     //Triangle Area Method
     public static double AreaOfATriangle(double baseLength, double height)
     {
+        //Set the area
         double area = 0.5 * baseLength * height;
         Console.WriteLine($"The area of an triangle is {area}");
         return area;
@@ -23,6 +24,7 @@ class Program
     //Rectangle Area Method
     public static double AreaOfARectangle(double length, double width)
     {
+        //Set the area
         double area = length * width;
         Console.WriteLine($"The area of an arectangle is {area}");
         return area;
@@ -31,6 +33,7 @@ class Program
     //Square Area Method
     public static double AreaOfASquare(double side)
     {
+        //Set the area
         double area =  side * side;
         Console.WriteLine($"The area of a square is {area}");
         return area;
@@ -58,7 +61,7 @@ class Program
         AreaOfARectangle(length, width);
         
         //Call AreaOfASquare
-        Console.WriteLine("How long is a side of the circle?");
+        Console.WriteLine("How long is a side of the square?");
         double side = double.Parse(Console.ReadLine());
         AreaOfASquare(side);
     }
