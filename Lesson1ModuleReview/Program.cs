@@ -8,6 +8,7 @@ class Program
         //Set the area
         double area =  radius * radius * Math.PI;
         
+        Console.WriteLine($"The area of a circle is {area}");
         return area;
     }
     
@@ -15,20 +16,24 @@ class Program
     public static double AreaOfATriangle(double baseLength, double height)
     {
         double area = 0.5 * baseLength * height;
-
+        Console.WriteLine($"The area of an triangle is {area}");
         return area;
     }
     
     //Rectangle Area Method
     public static double AreaOfARectangle(double length, double width)
     {
-        return length * width;
+        double area = length * width;
+        Console.WriteLine($"The area of an arectangle is {area}");
+        return area;
     }
     
     //Square Area Method
     public static double AreaOfASquare(double side)
     {
-        return side * side;
+        double area =  side * side;
+        Console.WriteLine($"The area of a square is {area}");
+        return area;
     }
     
     static void Main(string[] args)
